@@ -147,7 +147,7 @@ The reported result was **three zero-width (empty) intervals**, rather than **fo
 
 ---
 
-## NumPy — Unicode String-Processing Bug Report and Upstream Resolution
+## NumPy — Unicode and Numerical-Precision Bug Reports and Upstream Resolutions
 
 ### Issue #33125 — StringDType stripping misses ASCII characters after multibyte Unicode
 
@@ -176,6 +176,43 @@ My report:
 **Outcome:** Merged PR #33133 corrected the search bound to use byte length and closed issue #33125. The PR explicitly acknowledges my diagnosis: “Thank you @sauravsingla for diagnosing!”
 
 **Attribution:** My contribution was **bug discovery, reproduction, and technical diagnosis**. The code fix was implemented upstream by another contributor.
+
+### Issue #33173 — `np.gradient` loses precision with large integer timestamps
+
+**Contribution:** Original bug report, reproducible example, numerical-correctness investigation, and explanation of time-series anomaly-detection implications (`@sauravsingla`)  
+**Issue:** [numpy/numpy#33173](https://github.com/numpy/numpy/issues/33173) — opened **October 29, 2026**; closed as completed **November 22, 2026 (UTC)**  
+**Upstream fix:** [numpy/numpy PR #33174](https://github.com/numpy/numpy/pull/33174) — merged **November 22, 2026 (UTC)**, authored by another contributor (`@dave123981`)
+
+I identified and reported a numerical-precision bug in `np.gradient()` when integer coordinate arrays contain large absolute values, such as nanosecond-resolution Unix timestamps. The implementation converted integer coordinates to `float64` **before** calculating their differences, rounding away meaningful small time intervals and potentially producing incorrect derivatives or infinities.
+
+A minimal reproducer from my report:
+
+```python
+import numpy as np
+
+elapsed = np.array([0, 1000, 3000, 6000], dtype=np.int64)
+timestamps = 1767225600000000000 + elapsed
+values = elapsed.astype(np.float64)
+
+print(np.gradient(values, timestamps))
+# Reported: [0.9765625  0.9765625  1.01394288 1.06534091]
+print(np.gradient(values, elapsed))
+# Expected: [1. 1. 1. 1.]
+```
+
+My report:
+
+- demonstrated silent derivative errors for mathematically linear data when using large integer timestamp coordinates;
+- highlighted that smaller intervals can become indistinguishable after conversion to `float64`, producing infinite results;
+- isolated the issue by comparing absolute timestamp coordinates with equivalent elapsed-time coordinates;
+- described potential consequences for time-series anomaly detection, while explicitly **not claiming confirmed production impact**;
+- identified the earlier integer-conversion change as relevant background and offered to contribute a fix once the issue was confirmed.
+
+**Independent validation:** Another contributor reproduced the problem on NumPy 2.5.4, explained the premature rounding, and shared a workaround that subtracts the timestamp origin **while the values are still integers**. They also discussed an integer-difference-first approach to a permanent fix. See the [technical confirmation and proposed approach](https://github.com/numpy/numpy/issues/33173#issuecomment-6491687254).
+
+**Outcome:** PR #33174 changed the handling of integer coordinate differences and added regression coverage. It was merged into NumPy's `main` branch on November 22, 2026, closing issue #33173 as completed. This confirms upstream resolution in the source repository; it does not by itself establish availability in a published NumPy release.
+
+**Attribution:** My contribution was **bug discovery, reproduction, and technical reporting**. The merged implementation was authored by **another contributor**, not by me.
 
 ---
 
@@ -256,6 +293,7 @@ My open-source interests include:
 - cuDF DataFrame concatenation and iterator correctness
 - pandas interval handling and numerical precision
 - NumPy Unicode string-processing correctness
+- NumPy numerical stability for integer timestamp gradients
 - SciPy distance metrics and integer-overflow analysis
 - reproducible bug reporting and upstream issue triage
 
@@ -276,6 +314,8 @@ My open-source interests include:
 - [Merged pandas PR #71457 — Integer-precision fix](https://github.com/pandas-dev/pandas/pull/71457)
 - [NumPy issue #33125 — StringDType Unicode stripping](https://github.com/numpy/numpy/issues/33125)
 - [Merged NumPy PR #33133 — UTF-8 search-bound fix](https://github.com/numpy/numpy/pull/33133)
+- [NumPy issue #33173 — Large integer timestamp gradient precision](https://github.com/numpy/numpy/issues/33173)
+- [Merged NumPy PR #33174 — Integer coordinate precision fix](https://github.com/numpy/numpy/pull/33174)
 - [SciPy issue #26486 — Negative and asymmetric Canberra distance](https://github.com/scipy/scipy/issues/26486)
 - [Merged SciPy PR #26492 — Canberra dtype fix](https://github.com/scipy/scipy/pull/26492)
 
