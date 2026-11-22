@@ -2,7 +2,7 @@
 
 # Open-Source Contributions — NVIDIA RAPIDS cuGraph, cuDF, pandas, NumPy & SciPy
 
-This page highlights my upstream open-source work across **NVIDIA RAPIDS cuGraph**, **NVIDIA RAPIDS cuDF**, **pandas**, **NumPy**, and **SciPy**. In cuGraph, this includes authored and merged graph-algorithm fixes, regression coverage, and production-driven GPU cycle-enumeration requirements and API design. In cuDF, I reported and diagnosed an iterable-handling correctness bug that was subsequently closed as completed. In pandas, NumPy, and SciPy, I reported and investigated reproducible correctness bugs that were subsequently resolved through fixes authored by other contributors. Code authorship, issue reporting, and requirements contributions are distinguished explicitly below.
+This page highlights my upstream open-source work across **NVIDIA RAPIDS cuGraph**, **NVIDIA RAPIDS cuDF**, **pandas**, **NumPy**, and **SciPy**. In cuGraph, this includes merged graph-algorithm fixes, regression coverage, and production-driven GPU cycle-enumeration requirements and API design. In cuDF, I reported and diagnosed an iterable-handling correctness bug that was subsequently closed as completed. In pandas, NumPy, and SciPy, I reported and investigated reproducible correctness bugs that were subsequently resolved upstream. Merged code changes, issue reporting, and requirements contributions are distinguished explicitly below.
 
 ---
 
@@ -36,7 +36,7 @@ The merged pull request contained **5 commits**, changed **4 files**, and result
 **Pull request:** [rapidsai/cugraph#5584](https://github.com/rapidsai/cugraph/pull/5584)  
 **Related issue:** [rapidsai/cugraph#4191](https://github.com/rapidsai/cugraph/issues/4191)
 
-**Official release recognition:** This contribution is explicitly credited to `@sauravsingla` in the **Improvements** section of [NVIDIA RAPIDS cuGraph v26.10.00 release notes](https://github.com/rapidsai/cugraph/releases/tag/v26.10.00), released **October 8, 2026**. The release notes list PR #5584 for the multi-seed `ego_graph` offset fix, confirming its inclusion in an official upstream software release.
+**Official release recognition:** This contribution is explicitly credited in the **Improvements** section of [NVIDIA RAPIDS cuGraph v26.10.00 release notes](https://github.com/rapidsai/cugraph/releases/tag/v26.10.00), released **October 8, 2026**. The release notes list PR #5584 for the multi-seed `ego_graph` offset fix, confirming its inclusion in an official upstream software release.
 
 The lower-level `pylibcugraph.ego_graph` API already returned subgraph offsets for multiple seed vertices, but the higher-level Python wrapper discarded those offsets. This created ambiguous output when multiple seed vertices were supplied.
 
@@ -73,7 +73,7 @@ My contribution to the upstream design and requirements process included:
 - validating the proposed API shape based on a graph view, a cycle-length bound, and an optional seed-vertex list;
 - reviewing the proposed API when requested by the cuGraph maintainers and confirming that bounded cycle enumeration and optional seed filtering met the production requirement.
 
-This was a **requirements, workload-validation, and API-design contribution rather than authorship of the core implementation**. The cuGraph team subsequently implemented the functionality upstream: PR #5644 added single-GPU and multi-GPU C++ `simple_cycles` support, and PR #5669 added the C API and pylibcugraph exposure with `length_bound` and optional `seed_vertices`. PR #5669 closed issue #2462 after merging on **October 5, 2026**.
+This was a **requirements, workload-validation, and API-design contribution, not a core code implementation**. The cuGraph team subsequently implemented the functionality upstream: PR #5644 added single-GPU and multi-GPU C++ `simple_cycles` support, and PR #5669 added the C API and pylibcugraph exposure with `length_bound` and optional `seed_vertices`. PR #5669 closed issue #2462 after merging on **October 5, 2026**.
 
 The resulting upstream implementation spanned **29 commits across PRs #5644 and #5669**, with approximately **3,982 lines added and 195 lines removed (4,177 total line changes)** across the C++, C API, pylibcugraph, and test layers.
 
@@ -83,7 +83,7 @@ The resulting upstream implementation spanned **29 commits across PRs #5644 and 
 
 ### Issue #24818 — `cudf.concat` fails for generators of empty DataFrames while list inputs succeed
 
-**Contribution:** Original bug report, runtime reproduction, root-cause investigation, and proposed fix direction (`@sauravsingla`)  
+**Contribution:** Original bug report, runtime reproduction, root-cause investigation, and proposed fix direction  
 **Issue:** [NVIDIA/cudf#24818](https://github.com/NVIDIA/cudf/issues/24818) — opened **October 24, 2026**; closed as completed **November 12, 2026 (UTC)**  
 **Affected version:** cuDF 26.10.02
 
@@ -108,7 +108,7 @@ My contribution included:
 - proposing reuse of the materialized list for non-dictionary inputs while preserving dictionary keys and handling;
 - documenting the expected behavior and the testing environment, including its limitations.
 
-**Outcome:** GitHub records issue #24818 as closed with reason **completed**. This is an upstream issue-reporting and technical-diagnosis contribution; no merged implementation or code authorship is claimed here.
+**Outcome:** GitHub records issue #24818 as closed with reason **completed**. This is an upstream issue-reporting and technical-diagnosis contribution; no merged implementation is claimed here.
 
 **Validation scope:** The empty-DataFrame reproducer ran against the published cuDF CUDA 12 package. The environment had no NVIDIA GPU or host driver, so the report did not claim runtime validation of non-empty DataFrames.
 
@@ -118,7 +118,7 @@ My contribution included:
 
 ### Issue #71288 — `interval_range` loses precision for large integer endpoints
 
-**Contribution:** Original bug report, reproducible example, root-cause investigation, expected behavior, and suggested fix direction (`@sauravsingla`)  
+**Contribution:** Original bug report, reproducible example, root-cause investigation, expected behavior, and suggested fix direction  
 **Issue:** [pandas-dev/pandas#71288](https://github.com/pandas-dev/pandas/issues/71288) — opened **October 18, 2026**; closed as completed **October 23, 2026**  
 **Upstream fix:** [pandas-dev/pandas PR #71457](https://github.com/pandas-dev/pandas/pull/71457) — merged **October 23, 2026**
 
@@ -139,9 +139,9 @@ The reported result was **three zero-width (empty) intervals**, rather than **fo
 - suggested preserving exact integer arithmetic when integer endpoints and frequency are provided;
 - recommended regression tests for interval counts, boundary precision, and nonempty intervals near and above `2**53`.
 
-**Outcome:** The independently authored and merged PR #71457 updated integer-based interval generation to use exact integer arithmetic where applicable, including precise break-count calculation, while retaining the float path where necessary. It also added tests and a release-note entry. The merge closed issue #71288 as completed.
+**Outcome:** The merged PR #71457 updated integer-based interval generation to use exact integer arithmetic where applicable, including precise break-count calculation, while retaining the float path where necessary. It also added tests and a release-note entry. The merge closed issue #71288 as completed.
 
-**Attribution:** My upstream contribution here was **bug discovery, documentation, reproduction, and technical diagnosis**. The code fix was implemented upstream by another contributor.
+**Contribution scope:** Bug discovery, documentation, reproduction, and technical diagnosis. The merged code fix was implemented separately.
 
 **Official development release-note recognition:** The fix is documented in the [pandas 3.2.0 development release notes — Interval bug fixes](https://pandas.pydata.org/docs/dev/whatsnew/v3.2.0.html#interval), which explicitly reference my original issue **GH #71288** and describe incorrect interval counts, empty intervals, and incorrect spacing caused by floating-point precision loss for large integer endpoints. This independently documents the upstream resolution of my bug report. As of November 14, 2026, these are development release notes, not confirmation of a stable pandas 3.2.0 release.
 
@@ -151,7 +151,7 @@ The reported result was **three zero-width (empty) intervals**, rather than **fo
 
 ### Issue #33125 — StringDType stripping misses ASCII characters after multibyte Unicode
 
-**Contribution:** Original bug report, reproducible examples, comparison with Python string semantics, and root-cause investigation (`@sauravsingla`)  
+**Contribution:** Original bug report, reproducible examples, comparison with Python string semantics, and root-cause investigation  
 **Issue:** [numpy/numpy#33125](https://github.com/numpy/numpy/issues/33125) — closed as completed **October 23, 2026 (UTC)**  
 **Upstream fix:** [numpy/numpy PR #33133](https://github.com/numpy/numpy/pull/33133) — merged **October 23, 2026 (UTC)**
 
@@ -173,15 +173,15 @@ My report:
 - traced the likely cause to a byte-oriented search bounded by Unicode code-point count instead of UTF-8 byte length;
 - supplied regression examples and explained the potential impact on multilingual text normalization.
 
-**Outcome:** Merged PR #33133 corrected the search bound to use byte length and closed issue #33125. The PR explicitly acknowledges my diagnosis: “Thank you @sauravsingla for diagnosing!”
+**Outcome:** Merged PR #33133 corrected the search bound to use byte length and closed issue #33125. The PR explicitly acknowledges the diagnosis supplied in the original issue report.
 
-**Attribution:** My contribution was **bug discovery, reproduction, and technical diagnosis**. The code fix was implemented upstream by another contributor.
+**Contribution scope:** Bug discovery, reproduction, and technical diagnosis. The merged code fix was implemented separately.
 
 ### Issue #33173 — `np.gradient` loses precision with large integer timestamps
 
-**Contribution:** Original bug report, reproducible example, numerical-correctness investigation, and explanation of time-series anomaly-detection implications (`@sauravsingla`)  
+**Contribution:** Original bug report, reproducible example, numerical-correctness investigation, and explanation of time-series anomaly-detection implications  
 **Issue:** [numpy/numpy#33173](https://github.com/numpy/numpy/issues/33173) — opened **October 29, 2026**; closed as completed **November 22, 2026 (UTC)**  
-**Upstream fix:** [numpy/numpy PR #33174](https://github.com/numpy/numpy/pull/33174) — merged **November 22, 2026 (UTC)**, authored by another contributor (`@dave123981`)
+**Upstream fix:** [numpy/numpy PR #33174](https://github.com/numpy/numpy/pull/33174) — merged **November 22, 2026 (UTC)**
 
 I identified and reported a numerical-precision bug in `np.gradient()` when integer coordinate arrays contain large absolute values, such as nanosecond-resolution Unix timestamps. The implementation converted integer coordinates to `float64` **before** calculating their differences, rounding away meaningful small time intervals and potentially producing incorrect derivatives or infinities.
 
@@ -212,7 +212,7 @@ My report:
 
 **Outcome:** PR #33174 changed the handling of integer coordinate differences and added regression coverage. It was merged into NumPy's `main` branch on November 22, 2026, closing issue #33173 as completed. This confirms upstream resolution in the source repository; it does not by itself establish availability in a published NumPy release.
 
-**Attribution:** My contribution was **bug discovery, reproduction, and technical reporting**. The merged implementation was authored by **another contributor**, not by me.
+**Contribution scope:** Bug discovery, reproduction, and technical reporting; the merged implementation was developed separately.
 
 ---
 
@@ -220,7 +220,7 @@ My report:
 
 ### Issue #26486 — Canberra distance returns negative and asymmetric results for int64 inputs
 
-**Contribution:** Original bug report, minimal reproducer, mathematical correctness checks, root-cause investigation, and suggested fix direction (`@sauravsingla`)  
+**Contribution:** Original bug report, minimal reproducer, mathematical correctness checks, root-cause investigation, and suggested fix direction  
 **Issue:** [scipy/scipy#26486](https://github.com/scipy/scipy/issues/26486) — closed as completed **October 25, 2026**  
 **Upstream fix:** [scipy/scipy PR #26492](https://github.com/scipy/scipy/pull/26492) — merged **October 25, 2026**
 
@@ -246,7 +246,7 @@ My report:
 
 **Outcome:** Merged PR #26492 converted the first input to `float64`, matching the existing handling of the second input, and added a regression test for both argument orders at the int64 limit. The merge closed issue #26486 as completed.
 
-**Attribution:** My contribution was **bug discovery, reproduction, and root-cause analysis**. The code fix was implemented upstream by another contributor.
+**Contribution scope:** Bug discovery, reproduction, and root-cause analysis. The merged code fix was implemented separately.
 
 ---
 
