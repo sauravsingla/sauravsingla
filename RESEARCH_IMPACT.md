@@ -28,6 +28,14 @@ The authors discuss Singla and Ramachandra's comparison of pretrained transforme
 
 **Evidence:** [Springer Nature — full article](https://link.springer.com/article/10.1007/s44257-025-00035-4)
 
+### Transformer-based NLP — International Arab Journal of Information Technology (2026)
+
+**Citing work:** Kun Zhu and Nor Hasliza Md Saad, *Distilled Transformer for Climate Sentiment Analysis on Social Media*, International Arab Journal of Information Technology, May 2026.
+
+The authors, affiliated with Universiti Sains Malaysia, cite the transformer-model comparison by Singla and Ramachandra as reference **[52]** in their discussion of model efficiency, ALBERT and its architectural characteristics. In-text references appear on pages 429 and 432–433; the bibliographic entry appears on page 440. This is a technical reference to the original work, not evidence that the authors implemented a method developed by the original authors.
+
+**Evidence:** [Journal publication DOI](https://doi.org/10.34028/iajit/23/3/4) · [Official journal PDF](https://www.iajit.org/downloadfile/5416)
+
 ### Healthcare simulation — SAGE journal citation (2025)
 
 **Original work:** [Demand and Capacity Modelling in Healthcare Using Discrete Event Simulation (2020)](https://doi.org/10.4236/ojmsi.2020.84007)
@@ -47,6 +55,12 @@ The paper cites my research as an example of discrete-event simulation applied t
 Sahil Verma, Keegan Hines and John P. Dickerson cite my article in the introduction of *Amortized Generation of Sequential Algorithmic Recourses for Black-Box Models* as background for machine learning applications in finance.
 
 **Evidence:** [Official AAAI proceedings PDF — introduction (p. 8512) and references (p. 8519)](https://cdn.aaai.org/ojs/20828/20828-13-24841-1-2-20220628.pdf)
+
+### Related NeurIPS workshop citation (2020)
+
+Sahil Verma, John Dickerson and Keegan Hines also cite my credit-risk article in the introduction of *Counterfactual Explanations for Machine Learning: A Review*, presented at a NeurIPS 2020 workshop. The article is reference **[99]** on page 20. This is a contextual citation from the same author team as the AAAI paper above, not a separate independent research group.
+
+**Evidence:** [NeurIPS workshop manuscript](https://ml-retrospectives.github.io/neurips2020/camera_ready/5.pdf)
 
 ### ACM CIKM (2023)
 
