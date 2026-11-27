@@ -1,116 +1,74 @@
-# Saurav Singla — Selected Independent Research, Scholarly & Academic Impact
+# Saurav Singla — Selected Independent References & Research Impact
 
 [← Back to Saurav Singla’s main GitHub profile](./README.md)
 
-This page presents a curated set of independently traceable citations, substantive references, and academic adoption of my published research and selected technical writing. Only examples with publicly verifiable source material are included. The focus is on how later researchers explicitly cite or discuss the work, and how authored work is independently adopted in academic settings, without attributing others’ results to the original publication, article, or book.
+Selected, independently authored sources that explicitly cite, discuss or recommend my published work. Scholarly citations, industry references and academic reading-list inclusion are distinguished below. A citation does not, by itself, establish implementation or adoption of a method.
 
----
+## Research publications
 
-## MuleTrack: A Lightweight Temporal Learning Framework for Money Mule Detection in Digital Payments
+### MuleTrack — independent reference by OCBC researchers (KDD MLF 2026)
 
-**Original publication:** [Springer / DOI](https://doi.org/10.1007/978-3-032-02725-2_30) · [DBLP record](https://dblp.org/rec/conf/iwann/JambhrunkarSSK25)
+**Original work:** [MuleTrack: A Lightweight Temporal Learning Framework for Money Mule Detection in Digital Payments (Springer, 2025)](https://doi.org/10.1007/978-3-032-02725-2_30)
 
-### Independent citation — KDD 2026 Workshop on Machine Learning in Finance
+**Citing work:** Yuge Zhang et al., *Detection, Attribution, Narration: An End-to-End Pipeline for Explainable Money Mule Identification* (2026).
 
-*Detection, Attribution, Narration: An End-to-End Pipeline for Explainable Money Mule Identification* cites and substantively discusses **MuleTrack** in its related work. The paper identifies MuleTrack as a **Markov-chain-based framework for detecting money mule accounts in India’s UPI ecosystem**, placing it alongside subsequent approaches to operational money-mule detection and explainability in banking.
+The OCBC Singapore research team discusses MuleTrack in its related work as a Markov-chain-based approach to identifying mule accounts in India's UPI system. Reference **[6]** identifies all four original authors, including Saurav Singla.
 
-**Evidence:** [KDD 2026 MLF paper on arXiv](https://arxiv.org/abs/2607.17586)
+**Evidence:** [arXiv preprint](https://arxiv.org/abs/2607.17586) · [Full-text copy, related work and reference 6](https://www.researchgate.net/publication/410635124_Detection_Attribution_Narration_An_End-to-End_Pipeline_for_Explainable_Money_Mule_Identification)
 
-**Research-impact significance:** This is a direct, topic-specific citation in later money-mule research, showing that MuleTrack is being recognised within subsequent work on financial-crime detection.
+**Status:** KDD 2026 Machine Learning in Finance workshop paper; citation verified in the publicly available manuscript, not a separately verified archival proceedings record.
 
----
+### Transformer-based NLP — Springer Nature journal citation (2025)
 
-## Comparative Analysis of Transformer-Based Pre-Trained NLP Models
+**Original work:** [Comparative Analysis of Transformer-Based Pre-Trained NLP Models (2020)](https://doi.org/10.26438/ijcse/v8i11.4044)
 
-**Original publication:** [DOI](https://doi.org/10.26438/ijcse/v8i11.4044)
+**Citing work:** Guneet Kaur, Saemundur Haraldsson and Andrea Bracciali, *Comparative analysis of transformer models for sentiment classification of UK CBDC discourse on X*, Discover Analytics (30 June 2025).
 
-### Independent citation — Springer Nature financial-NLP research
+The authors discuss Singla and Ramachandra's comparison of pretrained transformer models and their suitability in different contexts. The original paper is reference **14**.
 
-A 2025 **Springer Nature** study on sentiment classification of UK Central Bank Digital Currency discourse explicitly discusses the work in its related-work section, stating that **Singla and Ramachandra** conducted a comparative analysis of transformer-based pretrained NLP models and highlighted the strengths of the models in different contexts.
+**Evidence:** [Springer Nature — full article](https://link.springer.com/article/10.1007/s44257-025-00035-4)
 
-**Evidence:** [Comparative analysis of transformer models for sentiment classification of UK CBDC discourse on X — Springer Nature](https://link.springer.com/article/10.1007/s44257-025-00035-4)
+### Healthcare simulation — SAGE journal citation (2025)
 
-### Independent citation — 2026 scalable NLP research from Morocco
+**Original work:** [Demand and Capacity Modelling in Healthcare Using Discrete Event Simulation (2020)](https://doi.org/10.4236/ojmsi.2020.84007)
 
-A 2026 study by researchers affiliated with universities in Morocco cites the paper as **Singla, S. & Ramachandra, N.** and discusses its comparison of **BERT, RoBERTa and ALBERT** for multiclass sentiment analysis. The later study benchmarks CNN and transformer architectures using **Apache Spark NLP** for distributed social-media sentiment analysis.
+**Citing work:** Lysanne Lessard and Antoine Sauré, *Enabling decision-making and innovation in learning health systems through simulation modelling*, Healthcare Management Forum (2025).
 
-**Evidence:** [Sentiment analysis of trending tweets using Spark NLP and deep learning: a benchmark study of CNN vs transformer models](https://nti.khai.edu/ojs/index.php/reks/article/view/reks.2026.1.10) · [DOI](https://doi.org/10.32620/reks.2026.1.10)
+The paper cites my research as an example of discrete-event simulation applied to diagnostic imaging operations in its table of simulation applications (reference **35**).
 
-**Research-impact significance:** These citations show the paper being referenced across distinct later applications of transformer-based sentiment analysis, including **financial NLP** and **scalable distributed NLP**.
+**Evidence:** [SAGE — full article and references](https://journals.sagepub.com/doi/10.1177/08404704251348857)
 
----
+## Scholarly references to technical writing
 
-## Demand and Capacity Modelling in Healthcare Using Discrete Event Simulation
+**Original article:** [Machine Learning to Predict Credit Risk in Lending Industry (AI Time Journal, 2020)](https://aitimejournal.com/machine-learning-to-predict-credit-risk-in-lending-industry)
 
-**Original publication:** [DOI](https://doi.org/10.4236/ojmsi.2020.84007)
+### AAAI Conference on Artificial Intelligence (2022)
 
-### Independent citation — comprehensive healthcare simulation review
+Sahil Verma, Keegan Hines and John P. Dickerson cite my article in the introduction of *Amortized Generation of Sequential Algorithmic Recourses for Black-Box Models* as background for machine learning applications in finance.
 
-The paper is cited in *Discrete-Event Simulation Modeling in Healthcare: A Comprehensive Review*, a 2021 review that systematically identified **231 papers** focused on discrete-event simulation in healthcare.
+**Evidence:** [Official AAAI proceedings PDF — introduction (p. 8512) and references (p. 8519)](https://cdn.aaai.org/ojs/20828/20828-13-24841-1-2-20220628.pdf)
 
-**Evidence:** [International Journal of Environmental Research and Public Health — MDPI](https://www.mdpi.com/1660-4601/18/22/12262) · [DOI](https://doi.org/10.3390/ijerph182212262)
+### ACM CIKM (2023)
 
-### Independent citation — healthcare appointment-scheduling review
+Sahil Verma and colleagues cite my article as reference **[45]** in *RecRec: Algorithmic Recourse for Recommender Systems*, using lending decisions as an example of consequential machine learning applications. This is a contextual citation, not a claim that RecRec implements my approach. Some authors overlap with the AAAI paper above.
 
-The work is also cited in the 2022 review *Appointment Scheduling Problem in Complexity Systems of the Healthcare Services: A Comprehensive Review*, which examines healthcare appointment-scheduling research and includes the original paper in its scholarly references.
+**Evidence:** [ACM publication DOI](https://doi.org/10.1145/3583780.3615181) · [Full-text copy and reference 45](https://www.researchgate.net/publication/373487634_RecRec_Algorithmic_Recourse_for_Recommender_Systems)
 
-**Evidence:** [Journal of Healthcare Engineering article on PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC8913063/) · [DOI](https://doi.org/10.1155/2022/5819813)
+## Industry and academic references to authored book
 
-### Independent citation — later simulation-modelling research
+**Book:** [Machine Learning for Finance — Saurav Singla, BPB Publications (2020)](https://in.bpbonline.com/products/machine-learning-for-finance)
 
-The paper is referenced in *Enabling decision-making and innovation in learning health systems through simulation modelling*, published in **Healthcare Management Forum**, providing an additional later citation in research on simulation as a healthcare decision-support tool.
+### Capco — industry white paper (2022)
 
-**Evidence:** [Article on PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC12329152/)
+Capco's *Taking Liquidity Forecasting to the Next Level with Artificial Intelligence and Data Analytics* lists my book as source **1**, identifying the author, title and ISBN 9789389328622 on page 17.
 
-**Research-impact significance:** These citations demonstrate continued scholarly use of the work across healthcare simulation reviews, appointment-scheduling research and later research on simulation-enabled healthcare decision-making.
+**Evidence:** [Official Capco white paper — sources, page 17](https://www.capco.com/-/media/CapcoMedia/Subfolder-Unsorted/Capco-2/PDFs/ARTIFICIAL-INTELIGENCE-AND-DATA-ANALYTICS_whitepaper_Capco_2022.ashx#page=17)
 
----
+### Pondicherry University — postgraduate curriculum (2025–26 onwards)
 
-## Scholarly Citations of Technical Writing
+The official M.Sc. Quantitative Finance syllabus names my book as one of three reference books for **MSQF 536: Machine Learning Techniques**, a four-credit course. It is listed as reference book **3** on page 32.
 
-### Machine Learning to Predict Credit Risk in Lending Industry
-
-**Original technical article:** [AI Time Journal](https://aitimejournal.com/machine-learning-to-predict-credit-risk-in-lending-industry)
-
-### Scholarly citation — AAAI 2022
-
-The AAAI 2022 paper *Amortized Generation of Sequential Algorithmic Recourses for Black-Box Models* cites the article in its introduction while discussing real-world applications of machine learning in domains including **finance**. This is a substantive in-text scholarly citation rather than bibliography presence alone.
-
-**Evidence:** [AAAI 2022 paper](https://cdn.aaai.org/ojs/20828/20828-13-24841-1-2-20220628.pdf)
-
-### Additional scholarly citation — ACM CIKM 2023
-
-The article is also cited in *RecRec: Algorithmic Recourse for Recommender Systems*, published at the **32nd ACM International Conference on Information and Knowledge Management (CIKM 2023)**.
-
-**Evidence:** [ACM DOI](https://doi.org/10.1145/3583780.3615181)
-
-**Research-impact significance:** These citations show that practitioner-oriented technical writing on credit-risk machine learning has been referenced in later peer-reviewed research on **algorithmic recourse and responsible machine learning**.
-
----
-
-## Academic Curriculum Adoption
-
-### Machine Learning For Finance
-
-**Book:** *Machine Learning For Finance* — Saurav Singla, BPB Publications, 2020
-
-### Academic curriculum adoption — Pondicherry University
-
-The official **M.Sc. Quantitative Finance** syllabus of **Pondicherry University**, effective from the academic year **2025–26 onwards**, includes *Machine Learning For Finance* by **Saurav Singla** among the reference books for its machine-learning curriculum.
-
-The book appears alongside established quantitative-finance texts including *Machine Learning in Finance: From Theory to Practice* by Matthew F. Dixon, Igor Halperin and Paul Bilokon.
-
-**Evidence:** [Official Pondicherry University M.Sc. Quantitative Finance syllabus](https://www.pondiuni.edu.in/wp-content/uploads/2026/07/PUSyllabusMscQuantitativeFinance2025-26-02072026.pdf)
-
-**Academic-impact significance:** Inclusion in an official postgraduate quantitative-finance curriculum provides independently verifiable evidence of the book’s academic adoption and educational relevance in machine learning applied to finance.
-
----
-
-## Research Profiles
-
-[Google Scholar](https://scholar.google.com/citations?user=1rUZyEAAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Saurav-Singla-4) · [Semantic Scholar](https://www.semanticscholar.org/author/Saurav-Singla/2370858010) · [ORCID](https://orcid.org/0000-0002-6404-3988)
-
-> **Selection approach:** This page intentionally highlights a small number of independently verifiable examples of downstream scholarly reference, substantive discussion, and academic adoption. Citation counts can vary across indexing platforms; the emphasis here is on traceable evidence of research, scholarly, and educational impact rather than aggregate citation totals. Research publications, technical writing, and academic curriculum adoption are clearly distinguished.
+**Evidence:** [Official university syllabus — page 32](https://www.pondiuni.edu.in/wp-content/uploads/2026/07/PUSyllabusMscQuantitativeFinance2025-26-02072026.pdf#page=32)
 
 ---
 
