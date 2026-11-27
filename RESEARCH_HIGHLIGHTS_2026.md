@@ -15,6 +15,7 @@ This page highlights selected peer-reviewed papers, applied-track and vision-tra
 **Status:** Accepted to the HiPC 2026 SRS Track on 4 November 2026 (camera-ready submission and in-person presentation pending; not yet published)  
 **Submission ID:** srs210s1  
 **Planned proceedings:** HiPC Workshop proceedings in IEEE Xplore, subject to completion of the conference's camera-ready and presentation requirements  
+**Official conference evidence:** [HiPC 2026 Student Research Symposium — accepted papers, entry No. 38](https://hipc.org/student-research-symposium/) (lists Saurav Singla with NPCI affiliation and co-authors from IISc and NPCI)  
 **Official author instructions:** [HiPC 2026 Author Resources](https://www.hipc.org/author-resources/)  
 
 This accepted research contribution addresses the evaluation of **synthetic benchmarks for real-time payment workloads**, connecting workload benchmarking and representativeness with the performance assessment of digital-payment systems. Detailed methods and results can be linked once the paper is publicly available.
