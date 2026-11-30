@@ -61,6 +61,12 @@ The following institutional records identify the book by title and author. Libra
 | Galala University | Egypt | [Official library catalogue record 11095](https://library.gu.edu.eg/cgi-bin/koha/opac-detail.pl?biblionumber=11095) · [ISBD record](https://library.gu.edu.eg/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=11095) — title and authorship confirmed in indexed catalogue entries; direct full-record access was unavailable at verification. |
 | Kavayitri Bahinabai Chaudhari North Maharashtra University (KBCNMU), Jalgaon | India | [Official 2024–25 new arrivals list, page 2](https://nmu.ac.in/Portals/39/New%20Arrivals%2024-25-1.pdf?ver=2020-01-27-150847-110#page=2) — accession number **88904**. |
 
+### Academic AI resource guide — Fo Guang University (Taiwan)
+
+Fo Guang University's AI Education Hub lists *Machine Learning for Finance* as entry **42**, identifying Saurav Singla as the author and providing the book's ISBN. This is institutional educational-resource listing, not evidence of formal curriculum adoption or classroom use.
+
+**Evidence:** [Official Fo Guang University AI Education Hub resource guide](https://3goodai.fgu.edu.tw/AIEduHub/Library)
+
 For separately documented curriculum inclusion and industry citations, see [Independent References & Research Impact](./RESEARCH_IMPACT.md).
 
 ## Related Educational Work
