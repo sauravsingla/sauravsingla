@@ -51,6 +51,18 @@ The book reflects Saurav Singla’s broader work at the intersection of machine 
 - [View *Machine Learning for Finance* on BPB Publications](https://in.bpbonline.com/products/machine-learning-for-finance)
 - [View *Machine Learning for Finance* on Google Books](https://books.google.com/books/about/Machine_Learning_for_Finance.html?id=7xISEAAAQBAJ)
 
+## University Library Holdings and Academic Availability
+
+The following institutional records identify the book by title and author. Library inclusion demonstrates academic availability, not necessarily classroom adoption or readership.
+
+| Institution | Country | Documentary evidence |
+|---|---|---|
+| Ho Chi Minh City University of Foreign Languages – Information Technology (HUFLIT) | Vietnam | [Official digital library record 87214](https://lib.huflit.edu.vn/en/tai-lieu/87214) — e-book ISBN 9789389328639; acquisition note dated 2 October 2024; full text available to authenticated university readers. |
+| Galala University | Egypt | [Official library catalogue record 11095](https://library.gu.edu.eg/cgi-bin/koha/opac-detail.pl?biblionumber=11095) · [ISBD record](https://library.gu.edu.eg/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=11095) — title and authorship confirmed in indexed catalogue entries; direct full-record access was unavailable at verification. |
+| Kavayitri Bahinabai Chaudhari North Maharashtra University (KBCNMU), Jalgaon | India | [Official 2024–25 new arrivals list, page 2](https://nmu.ac.in/Portals/39/New%20Arrivals%2024-25-1.pdf?ver=2020-01-27-150847-110#page=2) — accession number **88904**. |
+
+For separately documented curriculum inclusion and industry citations, see [Independent References & Research Impact](./RESEARCH_IMPACT.md).
+
 ## Related Educational Work
 
 - [Data Analysis for Business and Finance — Udemy Course](./UDEMY_COURSE.md)
