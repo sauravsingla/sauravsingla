@@ -18,6 +18,18 @@ The OCBC Singapore research team discusses MuleTrack in its related work as a Ma
 
 **Status:** KDD 2026 Machine Learning in Finance workshop paper; citation verified in the publicly available manuscript, not a separately verified archival proceedings record.
 
+### MuleTrack — independent methodological reference by Quantiphi researchers (2026)
+
+**Original work:** [MuleTrack: A Lightweight Temporal Learning Framework for Money Mule Detection in Digital Payments (Springer, 2025)](https://doi.org/10.1007/978-3-032-02725-2_30)
+
+**Citing work:** Owais Ahmad and Anirudh Deodhar, *Money-Mule Detection as a Relational Learning Problem: A Study on the RBIH NFPC Dataset* (15 October 2026), Applied Research, Quantiphi, Marlborough, Massachusetts, USA.
+
+The authors cite MuleTrack as reference **[32]** in Section 2 (Related Work) and explicitly state that they draw on its behavioural approach for account characterization (Figure 2). Their study examines weekly account behaviour using the Reserve Bank Innovation Hub dataset, originally comprising approximately 400 million transactions. This is evidence of a specific methodological influence on account characterization, not adoption of the complete MuleTrack Markov model or evidence of production deployment.
+
+**Evidence:** [arXiv preprint (2610.21314)](https://arxiv.org/abs/2610.21314) · [Full-text manuscript mirror — Section 2 and Figure 2](https://bytez.com/docs/arxiv/2610.21314/paper)
+
+**Status:** Preprint; citation and methodological attribution verified in the publicly indexed manuscript text. Peer-reviewed publication status has not been independently verified.
+
 ### Transformer-based NLP — Springer Nature journal citation (2025)
 
 **Original work:** [Comparative Analysis of Transformer-Based Pre-Trained NLP Models (2020)](https://doi.org/10.26438/ijcse/v8i11.4044)
