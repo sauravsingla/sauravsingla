@@ -48,6 +48,30 @@ The authors, affiliated with Universiti Sains Malaysia, cite the transformer-mod
 
 **Evidence:** [Journal publication DOI](https://doi.org/10.34028/iajit/23/3/4) · [Official journal PDF](https://www.iajit.org/downloadfile/5416)
 
+### Transformer-based NLP — Radioelectronic and Computer Systems (2026)
+
+**Citing work:** Chaimaa Benyamani, Hassan Badi, Imad Badi and Aziz Khamjane, *Sentiment analysis of trending tweets using Spark NLP and deep learning: a benchmark study of CNN vs transformer models*, Radioelectronic and Computer Systems, 2026(1), 138–162 (22 January 2026).
+
+The study compares CNN and transformer architectures for social-media sentiment classification. Its bibliography cites Singla and Ramachandra's 2020 transformer comparison. This establishes an independent scholarly reference, not implementation of the original authors' methodology.
+
+**Evidence:** [Official journal article and references](https://nti.khai.edu/ojs/index.php/reks/article/view/reks.2026.1.10/0) · [DOI](https://doi.org/10.32620/reks.2026.1.10)
+
+### Transformer-based NLP — ICCE 2025 conference proceedings (Philippines)
+
+**Citing work:** Kent Levi Bonifacio et al., *Automated Multilingual Sentiment Analysis of Student Comments in Faculty Evaluations using Transformer-Based AI*, Proceedings of the 33rd International Conference on Computers in Education (1 December 2025).
+
+Researchers from the Technological Institute of the Philippines, University of Science and Technology of Southern Philippines and Central Mindanao University examine transformer models for multilingual educational feedback using a dataset of 24,000 student comments. Singla and Ramachandra's 2020 paper appears in the bibliography on the final page. This is a bibliographic reference; specific methodological adoption is not established.
+
+**Evidence:** [Official APSCE proceedings entry](https://library.apsce.net/index.php/ICCE/article/view/6051) · [Official paper, PDF page 9](https://library.apsce.net/index.php/ICCE/article/download/6051/5981/7223#page=9) · [DOI](https://doi.org/10.58459/icce.2025.6051)
+
+### Transformer-based NLP — St. Xavier's College, Kolkata (2021)
+
+**Citing work:** Arighna Chakraborty and Asoke Nath, *Scope and Challenges in Conversational AI using Transformer Models*, International Journal of Scientific Research in Computer Science, Engineering and Information Technology, 7(6), 372–384 (26 December 2021).
+
+The authors, affiliated with St. Xavier's College (Autonomous), Kolkata, list Singla and Ramachandra's transformer comparison as reference **[24]**. This is an independent bibliographic reference in a study of conversational AI architectures.
+
+**Evidence:** [Journal manuscript, reference 24](https://ijsrcseit.com/paper/CSEIT217696.pdf) · [DOI](https://doi.org/10.32628/CSEIT217696)
+
 ### Healthcare simulation — SAGE journal citation (2025)
 
 **Original work:** [Demand and Capacity Modelling in Healthcare Using Discrete Event Simulation (2020)](https://doi.org/10.4236/ojmsi.2020.84007)
