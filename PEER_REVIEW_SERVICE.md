@@ -12,7 +12,7 @@ Selected scholarly service across data science, artificial intelligence, machine
 ## Reviewer
 
 - **IEEE International Conference on Data Science and Advanced Analytics (IEEE DSAA)**
-- **IEEE Global Sustainability Conference (IEEE GSCon)**
+- **IEEE Global Sustainability Conference (IEEE GSCon 2027)** — Peer Reviewer; [Certificate of Appreciation (PNG)](./certificates/GSCon_2027_Reviewer_Certificate_Saurav_Singla.png) (received December 1, 2026; conference scheduled for 9–11 January 2027, SVNIT, Surat).
 - **International Joint Conference on Neural Networks (IJCNN)**
 - **IEEE International Conference on AI Engineering and Innovations (AIEI)**
 - **IEEE International Conference on Microelectronics, Automation, Computing and Communications Systems (IEEE ICMACC)** — [Certificate of Appreciation (PDF)](./certificates/ICMACC_2026_Reviewer_Certificate_Saurav_Singla.pdf) (2026).
