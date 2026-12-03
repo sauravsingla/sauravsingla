@@ -40,6 +40,14 @@ The authors discuss Singla and Ramachandra's comparison of pretrained transforme
 
 **Evidence:** [Springer Nature — full article](https://link.springer.com/article/10.1007/s44257-025-00035-4)
 
+### Transformer-based NLP — Elsevier conference proceedings (2025)
+
+**Citing work:** Nassar Al Hafidh and Ahmed Al-Karawi, *Advanced Sentiment Analysis of Amazon Electronics Reviews Leveraging BERT: Model Optimization and Evaluation*, Procedia Computer Science, 258, 3608–3618 (2025).
+
+The authors cite my 2020 transformer-model comparison as reference **[2]** on page 3618, identifiable by its DOI. The study examines sentiment classification using BERT and Amazon electronics reviews. This is an independent scholarly citation in Elsevier's conference proceedings series, not evidence that Amazon authored the paper or that the authors implemented my proposed architecture.
+
+**Evidence:** [Elsevier publication](https://doi.org/10.1016/j.procs.2025.04.616) · [Full-text copy — reference 2, page 3618](https://www.researchgate.net/publication/391635395_Advanced_Sentiment_Analysis_of_Amazon_Electronics_Reviews_Leveraging_BERT_Model_Optimization_and_Evaluation)
+
 ### Transformer-based NLP — International Arab Journal of Information Technology (2026)
 
 **Citing work:** Kun Zhu and Nor Hasliza Md Saad, *Distilled Transformer for Climate Sentiment Analysis on Social Media*, International Arab Journal of Information Technology, May 2026.
@@ -89,6 +97,14 @@ The paper cites my research as an example of discrete-event simulation applied t
 The review, with authors affiliated with Shanghai Jiao Tong University, University College London and other institutions, lists my healthcare simulation paper as reference **84**. This is a verified bibliographic citation; implementation of my model is not established.
 
 **Evidence:** [Springer Nature — official article and reference 84](https://link.springer.com/article/10.1007/s11831-022-09855-z#ref-CR84)
+
+### Healthcare simulation — Journal of Healthcare Engineering review (2022)
+
+**Citing work:** Ali Ala and Feng Chen, *Appointment Scheduling Problem in Complexity Systems of the Healthcare Services: A Comprehensive Review*, Journal of Healthcare Engineering, 2022, Article 5819813 (3 March 2022).
+
+The authors, affiliated with Shanghai Jiao Tong University, cite my healthcare demand and capacity modelling paper as reference **[143]** in their review of healthcare appointment scheduling. This is a contextual scholarly reference, not evidence of deployment. Ali Ala also co-authored the Springer Nature critical review listed above; these are distinct publications with overlapping authorship.
+
+**Evidence:** [Wiley — official full text and reference 143](https://onlinelibrary.wiley.com/doi/full/10.1155/2022/5819813) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/35281532/)
 
 ### Healthcare simulation — international comprehensive review (2021)
 
