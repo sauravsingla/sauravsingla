@@ -130,6 +130,10 @@ Sahil Verma, John Dickerson and Keegan Hines also cite my credit-risk article in
 
 **Evidence:** [NeurIPS workshop manuscript](https://ml-retrospectives.github.io/neurips2020/camera_ready/5.pdf)
 
+**Expanded review and subsequent journal publication:** The November 2022 version of *Counterfactual Explanations and Algorithmic Recourses for Machine Learning: A Review* by Sahil Verma, Varich Boonsanong, Minh Hoang, Keegan E. Hines, John P. Dickerson and Chirag Shah (University of Washington and Arthur AI) cites my article in the introduction (page 1) and as reference **[281]** on page 21. The expanded review was subsequently published in ACM Computing Surveys, 56(12), Article 312 (2024). The citation was verified in the dated arXiv manuscript, not in the final publisher version, whose bibliography could not be accessed. This is related evidence for the same review lineage, not an additional independent citation entry.
+
+**Evidence:** [arXiv v3 — introduction](https://arxiv.org/pdf/2010.10596v3#page=1) · [arXiv v3 — reference 281](https://arxiv.org/pdf/2010.10596v3#page=21) · [ACM journal DOI](https://doi.org/10.1145/3677119) · [DBLP publication record](https://dblp.uni-trier.de/rec/journals/csur/VermaBHHDS24.html)
+
 ### ACM CIKM (2023)
 
 Sahil Verma and colleagues cite my article as reference **[45]** in *RecRec: Algorithmic Recourse for Recommender Systems*, using lending decisions as an example of consequential machine learning applications. This is a contextual citation, not a claim that RecRec implements my approach. Some authors overlap with the AAAI paper above.
