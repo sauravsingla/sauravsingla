@@ -106,6 +106,14 @@ The authors, affiliated with Shanghai Jiao Tong University, cite my healthcare d
 
 **Evidence:** [Wiley — official full text and reference 143](https://onlinelibrary.wiley.com/doi/full/10.1155/2022/5819813) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/35281532/)
 
+### Healthcare simulation — Chilean university research in Mathematics (2022)
+
+**Citing work:** Fabián Silva-Aravena, Hugo Núñez Delafuente and César A. Astudillo, *A Novel Strategy to Classify Chronic Patients at Risk: A Hybrid Machine Learning Approach*, Mathematics, 10(17), 3053 (24 August 2022).
+
+Researchers affiliated with Universidad Católica del Maule and Universidad de Talca (Chile) cite my healthcare demand and capacity modelling study in the introduction (page 1), with the full bibliographic entry at reference **[8]** (page 14). The citation provides context for healthcare demand and service capacity pressures; it does not establish adoption of my simulation model. Chile's National Agency for Research and Development (ANID) records the citing article as indexed in Web of Science and Scopus.
+
+**Evidence:** [Journal DOI](https://doi.org/10.3390/math10173053) · [University of Talca repository — published full text](https://repositorio.utalca.cl/repositorio/bitstreams/176e7e17-4cef-4caa-b5d9-378e3e0b959e/download#page=14) · [ANID bibliographic record](https://investigadores.anid.cl/es/public_search/work?id=755781)
+
 ### Healthcare simulation — international comprehensive review (2021)
 
 **Citing work:** Jesús Isaac Vázquez-Serrano, Rodrigo E. Peimbert-García and Leopoldo Eduardo Cárdenas-Barrón, *Discrete-Event Simulation Modeling in Healthcare: A Comprehensive Review*, International Journal of Environmental Research and Public Health, 18(22), 12262 (22 November 2021).
