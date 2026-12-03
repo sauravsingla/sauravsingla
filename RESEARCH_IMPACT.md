@@ -82,6 +82,22 @@ The paper cites my research as an example of discrete-event simulation applied t
 
 **Evidence:** [SAGE — full article and references](https://journals.sagepub.com/doi/10.1177/08404704251348857)
 
+### Healthcare simulation — Springer Nature critical review (2023)
+
+**Citing work:** Ali Ala, Vladimir Simic, Muhammet Deveci and Dragan Pamucar, *Simulation-Based Analysis of Appointment Scheduling System in Healthcare Services: A Critical Review*, Archives of Computational Methods in Engineering, 30, 1961–1978 (published online 27 November 2022).
+
+The review, with authors affiliated with Shanghai Jiao Tong University, University College London and other institutions, lists my healthcare simulation paper as reference **84**. This is a verified bibliographic citation; implementation of my model is not established.
+
+**Evidence:** [Springer Nature — official article and reference 84](https://link.springer.com/article/10.1007/s11831-022-09855-z#ref-CR84)
+
+### Healthcare simulation — international comprehensive review (2021)
+
+**Citing work:** Jesús Isaac Vázquez-Serrano, Rodrigo E. Peimbert-García and Leopoldo Eduardo Cárdenas-Barrón, *Discrete-Event Simulation Modeling in Healthcare: A Comprehensive Review*, International Journal of Environmental Research and Public Health, 18(22), 12262 (22 November 2021).
+
+Researchers affiliated with Tecnológico de Monterrey and Macquarie University cite my healthcare simulation paper in a review of 231 studies. This establishes a scholarly reference, not evidence of clinical deployment.
+
+**Evidence:** [Official journal article and references](https://www.mdpi.com/1660-4601/18/22/12262) · [DOI](https://doi.org/10.3390/ijerph182212262)
+
 ## Scholarly references to technical writing
 
 **Original article:** [Machine Learning to Predict Credit Risk in Lending Industry (AI Time Journal, 2020)](https://aitimejournal.com/machine-learning-to-predict-credit-risk-in-lending-industry)
@@ -103,6 +119,20 @@ Sahil Verma, John Dickerson and Keegan Hines also cite my credit-risk article in
 Sahil Verma and colleagues cite my article as reference **[45]** in *RecRec: Algorithmic Recourse for Recommender Systems*, using lending decisions as an example of consequential machine learning applications. This is a contextual citation, not a claim that RecRec implements my approach. Some authors overlap with the AAAI paper above.
 
 **Evidence:** [ACM publication DOI](https://doi.org/10.1145/3583780.3615181) · [Full-text copy and reference 45](https://www.researchgate.net/publication/373487634_RecRec_Algorithmic_Recourse_for_Recommender_Systems)
+
+### Royal Society of Chemistry — Chemical Science (2022)
+
+Geemi P. Wellawatte, Aditi Seshadri and Andrew D. White, affiliated with the University of Rochester, cite my credit-risk article in *Model agnostic generation of counterfactual explanations for molecules*, Chemical Science, 13, 3697–3705 (2022). This is a cross-disciplinary scholarly reference in explainable AI, not evidence that the molecular explanation method implements my financial machine-learning approach.
+
+**Evidence:** [Royal Society of Chemistry — publication](https://doi.org/10.1039/d1sc05259d) · [PubMed Central — full text and bibliography](https://pmc.ncbi.nlm.nih.gov/articles/PMC8966631/)
+
+### Amazon Science — NeurIPS co-located workshop (2022)
+
+Sahil Verma (University of Washington), Anurag Beniwal, Narayanan Sadagopan and Arjun Seshadri (Amazon) cite my credit-risk article as reference **[32]** on page 9 of *RecXplainer: Post-Hoc Attribute-Based Explanations for Recommender Systems*, presented at the Trustworthy Embodied AI workshop co-located with NeurIPS 2022.
+
+This is a contextual scholarly citation in an independently authored industrial research paper, not evidence of Amazon adopting my methodology. Sahil Verma also co-authored the AAAI and ACM CIKM papers listed above. This workshop paper should not be represented as a NeurIPS main-track publication.
+
+**Evidence:** [Official Amazon Science publication page](https://www.amazon.science/publications/recxplainer-post-hoc-attribute-based-explanations-for-recommender-systems) · [Original paper — page 9, reference 32](https://cdn.amazon.science/b6/0e/b190d03b41be8275e6083c651224/recxplainer-post-hoc-attribute-based-explanations-for-recommender-systems.pdf#page=9)
 
 ## Industry and academic references to authored book
 
