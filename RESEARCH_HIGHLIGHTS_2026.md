@@ -161,18 +161,16 @@ This work proposes a knowledge-distillation framework that transfers attention r
 
 ### MuleTrack: A Lightweight Temporal Learning Framework for Money Mule Detection in Digital Payments
 
-**International Work-Conference on Artificial Neural Networks (IWANN 2025)** · Springer, Lecture Notes in Computer Science, vol. 16008
+**International Work-Conference on Artificial Neural Networks (IWANN 2025)** · Springer, Lecture Notes in Computer Science
 
-**Status:** Published conference paper, pp. 384–397; first published online on 1 October 2025 (Springer's formal citation year is 2026)  
-**Authors:** Ganesh Jambhrunkar, Harsh Sharma, Saurav Singla and Thirumalai Kailasam (NPCI)  
-**Springer:** [View the published paper](https://link.springer.com/chapter/10.1007/978-3-032-02725-2_30)  
+**Status:** Published conference paper, pp. 384–397  
 **DOI:** [10.1007/978-3-032-02725-2_30](https://doi.org/10.1007/978-3-032-02725-2_30)  
-**DBLP:** [IWANN 2025 proceedings record](https://dblp.org/db/conf/iwann/iwann2025-1.html)  
+**DBLP:** [Publication record](https://dblp.org/rec/conf/iwann/JambhrunkarSSK25)  
 **Independent research impact:** [OCBC Singapore and Quantiphi research references](./RESEARCH_IMPACT.md)
 
-This work combines domain-specific heuristics and Markov-chain modelling to identify temporal patterns in UPI account activity associated with money-mule behaviour. The authors compare the approach with supervised machine-learning methods and report stronger performance for the Markov-chain model in their evaluation, contributing an interpretable and scalable approach to anti-money laundering analytics.
+This work proposes a hybrid framework combining domain-specific heuristics and Markov-chain modelling to identify temporal patterns associated with money-mule accounts in UPI. Evaluated against supervised machine-learning methods, the approach supports scalable financial-crime detection and anti-money laundering analytics.
 
-**Research areas:** Money Mule Detection · Anti-Money Laundering · Markov Chains · Temporal Learning · Financial Crime Analytics · Digital Payments
+**Research areas:** Money Mule Detection · Markov Chains · Temporal Learning · Anti-Money Laundering · Financial Crime Analytics
 
 ---
 
