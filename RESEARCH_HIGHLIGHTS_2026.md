@@ -144,6 +144,21 @@ This work presents a scalable framework for temporal graph motif mining over **l
 
 ---
 
+### G-TED SAM: Node Classification via Graph Transformer to Simple Attention Model Distillation
+
+**International Work-Conference on Artificial Neural Networks (IWANN 2025)** · Springer, Lecture Notes in Computer Science
+
+**Status:** Published conference paper, pp. 447–458  
+**DOI:** [10.1007/978-3-032-02725-2_35](https://doi.org/10.1007/978-3-032-02725-2_35)  
+**DBLP:** [Publication record](https://dblp.org/rec/conf/iwann/MathurGSAARKS25)  
+**Official NPCI announcement:** [G-TED SAM technical blog](https://www.linkedin.com/posts/npci_frauddetection-digitalpayments-npcitechblog-activity-7367073595220574210-dOmc)
+
+This work proposes a knowledge-distillation framework that transfers attention representations from a graph transformer to a lightweight Simple Attention Model (SAM). Evaluated on UPI transaction data, the approach reduces model size and inference time for efficient fraud detection. NPCI's accompanying technical blog credits Saurav Singla and Aditya Mathur as its authors.
+
+**Research areas:** Graph AI · Knowledge Distillation · Financial Fraud Detection · Efficient Inference
+
+---
+
 ## Research Context
 
 Together, these publications, vision-track contributions and industry research outputs reflect research spanning trustworthy agentic data mining, sample-frame awareness, LLM-driven feature engineering, synthetic benchmarking for real-time payments, temporal graph intelligence, scalable data systems, GPU-accelerated analytics, adaptive fraud detection, financial-crime analytics and production AI for large digital ecosystems.
