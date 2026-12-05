@@ -2,6 +2,14 @@
 
 Public technology launches, expert engagements, governance nominations and independent coverage of my work in AI, fintech and open source.
 
+## Global Fintech Fest 2025 — NPCI Vigil-AI Launch
+
+- Presented and launched Vigil-AI on 7 October 2025 as Head of Data Science at the National Payments Corporation of India (NPCI).
+- Released six open-source AI/ML models: three for financial fraud detection and three for money-mule account detection.
+- **Video:** [NPCI Day 1 livestream](https://www.youtube.com/watch?v=EXQbGO67Jtc&t=20940s) — approximately 5:49:00–5:57:00 (8 minutes).
+- **Official announcement:** [NPCI on X — 7 October 2025](https://x.com/NPCI_NPCI/status/1975558770370748438)
+- **Media:** [Business Standard — 17 June 2026](https://www.business-standard.com/finance/news/npci-unveils-drunix-to-support-blockchain-and-tokenisation-ecosystems-126061701135_1.html) — References Vigil-AI among NPCI's technology initiatives.
+
 ## Global Fintech Fest 2025 AI Report
 
 - Cited as an expert on graph AI for money-mule detection, model drift, retraining and false-positive reduction.
@@ -18,14 +26,6 @@ Public technology launches, expert engagements, governance nominations and indep
 - Delivered *Unmasking Financial Crime: Money Mule Detection with AI*, covering suspicious transaction patterns, financial crime networks and AI-driven account detection.
 - **Video:** [Global Fintech Fest — Saurav Singla, Expert Speaker](https://www.youtube.com/watch?v=d2Dai8OcVAo) — Official channel, published 10 November 2025.
 - **Official NPCI LinkedIn post:** [GFF 2025 Masterclass](https://www.linkedin.com/posts/npci_gff2025-gff2025-npcigff2025-ugcPost-7381271098103005184-7CsS)
-
-## Global Fintech Fest 2025 — NPCI Vigil-AI Launch
-
-- Presented and launched Vigil-AI on 7 October 2025 as Head of Data Science at the National Payments Corporation of India (NPCI).
-- Released six open-source AI/ML models: three for financial fraud detection and three for money-mule account detection.
-- **Video:** [NPCI Day 1 livestream](https://www.youtube.com/watch?v=EXQbGO67Jtc&t=20940s) — approximately 5:49:00–5:57:00 (8 minutes).
-- **Official announcement:** [NPCI on X — 7 October 2025](https://x.com/NPCI_NPCI/status/1975558770370748438)
-- **Media:** [Business Standard — 17 June 2026](https://www.business-standard.com/finance/news/npci-unveils-drunix-to-support-blockchain-and-tokenisation-ecosystems-126061701135_1.html) — References Vigil-AI among NPCI's technology initiatives.
 
 ## Mumbai Tech Week 2025 — Expert Masterclass
 
