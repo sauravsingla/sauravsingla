@@ -2,12 +2,6 @@
 
 Public technology launches, expert engagements, governance nominations and independent coverage of my work in AI, fintech and open source.
 
-## Python Packaging Council Election 2026
-
-- One of 17 official nominees for the inaugural Python Packaging Council, responsible for Python packaging interoperability standards.
-- Election for five council seats concluded on 15 September 2026.
-- **Sources:** [Python.org nominee profile](https://www.python.org/nominations/elections/2026-python-packaging-council/nominees/saurav-singla/) · [OpaVote final results](https://opavote.com/results/4727898127990784)
-
 ## NIBM FinTech Edge 2026 — Expert Panelist
 
 - Participated in the panel *Rise of Intelligent Banking in AI Era* at the National Institute of Bank Management (NIBM), Pune, on 27 February 2026, representing NPCI as Head of Data Science.
@@ -37,6 +31,12 @@ Public technology launches, expert engagements, governance nominations and indep
 
 - Delivered *Unmasking Financial Crime: Money Laundering and Money Mule Detection with AI*, representing NPCI as Head of Data Science at Mumbai Tech Week 2025.
 - **Official recognition:** [NPCI LinkedIn — 28 February 2025](https://www.linkedin.com/posts/npci_npcialwaysforward-ai-frauddetection-ugcPost-7301226030428508161-KNiS).
+
+## Python Packaging Council Election 2026 — Candidate
+
+- Self-nominated and listed as one of 17 official candidates for the inaugural Python Packaging Council, responsible for Python packaging interoperability standards.
+- Election for five council seats concluded on 15 September 2026; candidacy did not result in election.
+- **Sources:** [Python.org nominee profile](https://www.python.org/nominations/elections/2026-python-packaging-council/nominees/saurav-singla/) · [OpaVote final results](https://opavote.com/results/4727898127990784)
 
 ---
 
