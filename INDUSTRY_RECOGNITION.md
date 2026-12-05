@@ -26,6 +26,7 @@ Public technology launches, expert engagements, governance nominations and indep
 
 - Delivered *Unmasking Financial Crime: Money Mule Detection with AI*, covering suspicious transaction patterns, financial crime networks and AI-driven account detection.
 - **Video:** [Global Fintech Fest — Saurav Singla, Expert Speaker](https://www.youtube.com/watch?v=d2Dai8OcVAo) — Official channel, published 10 November 2025.
+- **Official NPCI LinkedIn post:** [GFF 2025 Masterclass](https://www.linkedin.com/posts/npci_gff2025-gff2025-npcigff2025-ugcPost-7381271098103005184-7CsS)
 
 ## Global Fintech Fest 2025 AI Report
 
