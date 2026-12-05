@@ -174,6 +174,48 @@ This work proposes a hybrid framework combining domain-specific heuristics and M
 
 ---
 
+### Empowering Scalable Fraud Detection Using Graph Neural Networks and Incremental Learning
+
+**International Work-Conference on Artificial Neural Networks (IWANN 2025)** · Springer, Lecture Notes in Computer Science
+
+**Status:** Published conference paper, pp. 128–139  
+**DOI:** [10.1007/978-3-032-02728-3_11](https://doi.org/10.1007/978-3-032-02728-3_11)  
+**DBLP:** [Publication record](https://dblp.org/rec/conf/iwann/KumarGSSR25)
+
+This work develops a graph-based fraud-detection approach combining scalable clustering, weighted undersampling and incremental learning. Elastic Weight Consolidation helps retain previously learned patterns while adapting to evolving fraud behaviour, addressing class imbalance and catastrophic forgetting.
+
+**Research areas:** Graph Neural Networks · Incremental Learning · Fraud Detection · Imbalanced Learning · Elastic Weight Consolidation
+
+---
+
+### Reinforcement Learning for UPI Fraud Detection: Actor Critic Optimization Approach
+
+**IFIP International Conference on Artificial Intelligence Applications and Innovations (AIAI 2025)** · Springer, IFIP Advances in Information and Communication Technology
+
+**Status:** Published conference paper, pp. 297–308  
+**DOI:** [10.1007/978-3-031-96228-8_22](https://doi.org/10.1007/978-3-031-96228-8_22)  
+**DBLP:** [Publication record](https://dblp.org/rec/conf/aiai/JaniKGSK25)
+
+This work applies Advantage Actor-Critic (A2C) reinforcement learning to optimise the hyperparameters of an XGBoost classifier for UPI fraud detection. It explores reinforcement-learning-based optimisation for financial transaction classification.
+
+**Research areas:** Reinforcement Learning · Actor-Critic Methods · Hyperparameter Optimisation · XGBoost · UPI Fraud Detection
+
+---
+
+### Imbalanced Graph Learning via Graph Attention Network and Variational Autoencoder
+
+**IFIP International Conference on Artificial Intelligence Applications and Innovations (AIAI 2025)** · Springer, IFIP Advances in Information and Communication Technology
+
+**Status:** Published conference paper, pp. 185–195  
+**DOI:** [10.1007/978-3-031-96228-8_14](https://doi.org/10.1007/978-3-031-96228-8_14)  
+**DBLP:** [Publication record](https://dblp.org/rec/conf/aiai/BinjolaGASKSR25)
+
+This work combines graph attention networks with a variational autoencoder to generate synthetic minority-class examples from graph-aware node embeddings. A multilayer perceptron trained on real and synthetic samples addresses class imbalance in graph-structured financial data.
+
+**Research areas:** Graph Attention Networks · Variational Autoencoders · Synthetic Oversampling · Imbalanced Learning · Financial Fraud Detection
+
+---
+
 ## Research Context
 
 Together, these publications, vision-track contributions and industry research outputs reflect research spanning trustworthy agentic data mining, sample-frame awareness, LLM-driven feature engineering, synthetic benchmarking for real-time payments, temporal graph intelligence, scalable data systems, GPU-accelerated analytics, adaptive fraud detection, financial-crime analytics and production AI for large digital ecosystems.
