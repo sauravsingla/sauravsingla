@@ -26,13 +26,6 @@ Public technology launches, expert engagements, governance nominations and indep
 - Cited as an expert on graph AI for money-mule detection, model drift, retraining and false-positive reduction.
 - **Source:** [GFF 2025 AI Report — page 11](https://www.eoiparis.gov.in/content/GFF2025_paris_event_13_03_2026_02.pdf)
 
-## Independent Media Coverage — NPCI Money-Mule Detection & Federated AI
-
-- [The Economic Times — 30 June 2026](https://economictimes.indiatimes.com/news/economy/finance/npci-turns-to-ai-to-stop-frauds-from-siphoning-off-money/articleshow/132078821.cms) — Reports NPCI's federated learning pilot for real-time tracking of fraudulent funds across banks while preserving customer data privacy.
-- [ETBFSI — 29 August 2024](https://bfsi.economictimes.indiatimes.com/news/npci-working-on-model-to-identify-mule-accounts-ajay-kumar-choudhary/112895125) — NPCI Chairman Ajay Kumar Choudhary confirms the development and pilot testing of a money-mule detection model.
-
-These media articles cover NPCI's initiatives rather than personal attribution.
-
 ---
 
 [← Back to main profile](./README.md)
