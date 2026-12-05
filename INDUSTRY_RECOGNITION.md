@@ -34,7 +34,7 @@ Public technology launches, expert engagements, governance nominations and indep
 
 ## Python Packaging Council Election 2026 — Candidate
 
-- Self-nominated and listed as one of 17 official candidates for the inaugural Python Packaging Council, responsible for Python packaging interoperability standards.
+- Listed as one of 17 official candidates for the inaugural Python Packaging Council, responsible for Python packaging interoperability standards.
 - Election for five council seats concluded on 15 September 2026; candidacy did not result in election.
 - **Sources:** [Python.org nominee profile](https://www.python.org/nominations/elections/2026-python-packaging-council/nominees/saurav-singla/) · [OpaVote final results](https://opavote.com/results/4727898127990784)
 
