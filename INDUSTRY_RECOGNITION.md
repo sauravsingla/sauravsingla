@@ -12,7 +12,7 @@ Public technology launches, expert engagements, governance nominations and indep
 
 - Participated in the panel *Rise of Intelligent Banking in AI Era* at the National Institute of Bank Management (NIBM), Pune, on 27 February 2026, representing NPCI as Head of Data Science.
 - NIBM is an autonomous apex banking institute established by the Reserve Bank of India in 1969.
-- **Sources:** [NIBM Innovation Council panel announcement](https://www.linkedin.com/posts/iicnibm_fintechedge-fintechsummit2026-intelligentbanking-activity-7432773298683420674-lfye) · [Panel moderator, Prof. Sujeet K. Sharma, IIM Nagpur](https://www.linkedin.com/posts/professor-sujeet-k-sharma-64679a32_i-am-delighted-to-share-that-i-participated-activity-7434456309065760768-rB73) · [Official event listing](https://alumni.nibmindia.org/events/event/591346.dz)
+- **Sources:** [NIBM Innovation Council panel announcement](https://www.linkedin.com/posts/iicnibm_fintechedge-fintechsummit2026-intelligentbanking-activity-7432773298683420674-lfye) · [Panel moderator, Prof. Sujeet K. Sharma, IIM Nagpur](https://www.linkedin.com/posts/professor-sujeet-k-sharma-64679a32_i-am-delighted-to-share-that-i-participated-activity-7434456309065760768-rB73)
 
 ## Global Fintech Fest 2025 — NPCI Vigil-AI Launch
 
