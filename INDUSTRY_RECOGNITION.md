@@ -19,6 +19,13 @@ This page highlights independent industry and open-source recognition, official 
 - **Official launch announcement:** [NPCI on X — 7 October 2025](https://x.com/NPCI_NPCI/status/1975558770370748438)
 - **Independent media coverage:** [Business Standard — 17 June 2026](https://www.business-standard.com/finance/news/npci-unveils-drunix-to-support-blockchain-and-tokenisation-ecosystems-126061701135_1.html) — Acknowledges Vigil-AI among NPCI's technology initiatives.
 
+## Global Fintech Fest 2025 — Expert Masterclass on Money Mule Detection
+
+- **Industry Expert & Masterclass Speaker** — Delivered a technical masterclass titled *Unmasking Financial Crime: Money Mule Detection with AI* at Global Fintech Fest 2025, representing NPCI as Head of Data Science.
+- **Technical Focus** — AI-driven identification of suspicious transaction patterns, financial crime networks and money-mule accounts.
+- **Industry Significance** — Shared practical insights into AI-enabled fraud prevention and digital payment security with the fintech ecosystem.
+- **Official video:** [Global Fintech Fest — Saurav Singla, Expert Speaker](https://www.youtube.com/watch?v=d2Dai8OcVAo), published on 10 November 2025 by the official Global Fintech Fest channel.
+
 ## Global Fintech Fest 2025 AI Report
 
 - **Global Fintech Fest 2025 AI Report** — Featured expert cited for perspectives on Graph AI-based money-mule detection, model drift, retraining and false-positive reduction.
