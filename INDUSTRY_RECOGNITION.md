@@ -32,6 +32,11 @@ Public technology launches, expert engagements, governance nominations and indep
 - Cited as an expert on graph AI for money-mule detection, model drift, retraining and false-positive reduction.
 - **Source:** [GFF 2025 AI Report — page 11](https://www.eoiparis.gov.in/content/GFF2025_paris_event_13_03_2026_02.pdf)
 
+## Mumbai Tech Week 2025 — Expert Masterclass
+
+- Delivered *Unmasking Financial Crime: Money Laundering and Money Mule Detection with AI*, representing NPCI as Head of Data Science at Mumbai Tech Week 2025.
+- **Official recognition:** [NPCI LinkedIn — 28 February 2025](https://www.linkedin.com/posts/npci_npcialwaysforward-ai-frauddetection-ugcPost-7301226030428508161-KNiS).
+
 ---
 
 [← Back to main profile](./README.md)
