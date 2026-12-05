@@ -8,6 +8,17 @@ This page highlights independent industry and open-source recognition, official 
 - **Election completed — 15 September 2026** — The inaugural election concluded for five council seats. My candidacy is included in the official final OpaVote results.
 - **Official sources:** [Python.org nominee profile](https://www.python.org/nominations/elections/2026-python-packaging-council/nominees/saurav-singla/) · [OpaVote final results](https://opavote.com/results/4727898127990784)
 
+## Global Fintech Fest 2025 — NPCI Vigil-AI Launch
+
+- **Public Technology Launch & Industry Representation** — Presented and launched NPCI Vigil-AI at Global Fintech Fest (GFF) on 7 October 2025, representing the National Payments Corporation of India (NPCI) as Head of Data Science.
+- **Open-Source AI Innovation** — Publicly launched six open-source AI/ML models:
+  - Three models for financial fraud detection.
+  - Three models for money-mule account detection.
+- **Industry Significance** — Designed to strengthen digital payment security, democratise access to fraud detection technologies and promote collaborative AI innovation across the banking and financial services ecosystem.
+- **Official video evidence:** [NPCI GFF 2025 — Day 1 Livestream](https://www.youtube.com/watch?v=EXQbGO67Jtc&t=20940s) — 5:49:00–5:57:00 (approximately 8 minutes).
+- **Official launch announcement:** [NPCI on X — 7 October 2025](https://x.com/NPCI_NPCI/status/1975558770370748438)
+- **Independent media coverage:** [Business Standard — 17 June 2026](https://www.business-standard.com/finance/news/npci-unveils-drunix-to-support-blockchain-and-tokenisation-ecosystems-126061701135_1.html) — Acknowledges Vigil-AI among NPCI's technology initiatives.
+
 ## Global Fintech Fest 2025 AI Report
 
 - **Global Fintech Fest 2025 AI Report** — Featured expert cited for perspectives on Graph AI-based money-mule detection, model drift, retraining and false-positive reduction.
